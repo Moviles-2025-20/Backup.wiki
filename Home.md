@@ -1,0 +1,20 @@
+# Team 32 Back up - Wiki
+
+# Members:
+
+# Sprint 1
+
+| Micro-Sprint | Due Date |
+|--------------|----------|
+| [MS1](https://github.com/Moviles-2025-20/Wiki/wiki/MS1) | (Optional)August 9th, 5:00 h |
+| [MS2](https://github.com/Moviles-2025-20/Wiki/wiki/MS2) | August 16th, 5:00 h |
+| [MS3]() | date |
+| [MS4]() | date |
+| [Sprint 1]() | date |
+
+# Repositories
+* Link Swift:
+* Link Flutter:
+* Kanban Board:
+
+# Additional Information
